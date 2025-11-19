@@ -1,12 +1,50 @@
-<html>
-  <head>
-    <title>SumoodCare Profile</title>
-  </head>
-  <body style="margin:0; height:100vh;">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>SumoodCare | Company Profile</title>
+
+    <meta name="description" content="SumoodCare is a professional care services company. View and download our official company profile in PDF format." />
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://sumoodcare.sa/" />
+
+    <!-- OpenGraph for sharing -->
+    <meta property="og:title" content="SumoodCare | Company Profile">
+    <meta property="og:description" content="View and download the official SumoodCare company profile.">
+    <meta property="og:url" content="https://sumoodcare.sa/">
+    <meta property="og:type" content="website">
+
+    <!-- SEO Hint: this text helps Google understand the content -->
+    <meta name="keywords" content="SumoodCare, company profile, Sumood Care Saudi Arabia, care services Saudi Arabia">
+
+    <style>
+        /* ensures PDF fills the page */
+        html, body {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            overflow: hidden;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Hidden descriptive text for SEO (Google reads it, users don't see it) -->
+    <div style="opacity:0; height:0; overflow:hidden;">
+        SumoodCare is a Saudi company providing high-quality care services. This webpage displays our official company profile document for partners, clients, and stakeholders. You can view, download, and share the PDF containing company details, services, mission, and contact information.
+    </div>
+
+    <!-- PDF Viewer -->
     <embed 
       src="profile.pdf#zoom=25" 
       type="application/pdf" 
       width="100%" 
-      height="100%" />
-  </body>
+      height="100%" 
+    />
+
+</body>
 </html>
